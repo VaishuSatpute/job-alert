@@ -1,0 +1,8 @@
+[
+  {"name": "PhonePe", "source": "greenhouse", "slug": "phonepe"},
+  {"name": "Postman", "source": "greenhouse", "slug": "postman"},
+  {"name": "Groww", "source": "greenhouse", "slug": "groww"},
+  {"name": "Druva", "source": "greenhouse", "slug": "druva"},
+  {"name": "Meesho", "source": "lever", "slug": "meesho"},
+  {"name": "CRED", "source": "lever", "slug": "cred"}
+]
